@@ -125,9 +125,58 @@
     },
     "regra_maioria_acc": 0.4165
   },
+  "caderno": {
+    "sem_posicao_seeds": [
+      0.451,
+      0.4515,
+      0.4485
+    ],
+    "sem_posicao_media": 0.4503,
+    "escala_0.1_seeds": [
+      0.467,
+      0.451,
+      0.446
+    ],
+    "transformer_16_seeds": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "rnn_16_seeds": [
+      0.994,
+      1.0,
+      0.673
+    ],
+    "transformer_40_seeds": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "rnn_40_seeds": [
+      0.348,
+      0.3365,
+      0.3375
+    ],
+    "rnn_40_seed0_metades": {
+      "mediana_distancia": 23.0,
+      "perto": 0.3493,
+      "longe": 0.3467,
+      "n_perto": 1005,
+      "n_longe": 995
+    },
+    "troca": {
+      "muda_ao_trocar_alvo": 1.0,
+      "muda_ao_trocar_outra_letra": 0.0
+    },
+    "escalar_seeds": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
   "ambiente": {
     "python": "3.12.3",
     "torch": "2.15.0+cpu",
-    "minutos": 4.2
+    "minutos": 9.5
   }
 }
